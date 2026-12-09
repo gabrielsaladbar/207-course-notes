@@ -1841,4 +1841,4 @@ run/test buttons light up. From the command line the equivalent is
 - **Exercise 4 — Digit sum** (`while` loops). Complete `digitSum` in
   [DigitSum.java](exercises/ex04-digit-sum/src/main/java/DigitSum.java) so it sums the
   digits of an integer, and run
-  [DigitSumTest.java](exercises/ex04-digit-sum/src/test/java/DigitSumTest.java).
+  [DigitSumTest.java](exercises/ex04-digit-sum/java/DigitSumTest.java).

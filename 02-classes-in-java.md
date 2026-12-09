@@ -325,17 +325,17 @@ the one-time step of enabling the `exercises` profile in IntelliJ.
   methods). Complete
   [MyHashing.java](exercises/ex06-overloading/src/main/java/MyHashing.java) so the
   two constructors and the three `hash` overloads behave as documented, then run
-  [MyHashingTest.java](exercises/ex06-overloading/src/test/java/MyHashingTest.java).
+  [MyHashingTest.java](exercises/ex06-overloading/test/java/MyHashingTest.java).
 - **Exercise 7 — Equality** (`toString`, `equals`, `hashCode`). Override the three
   methods in [Point.java](exercises/ex07-equality/src/main/java/Point.java) so two
   points with the same coordinates are equal, then run
-  [PointTest.java](exercises/ex07-equality/src/test/java/PointTest.java).
+  [PointTest.java](exercises/ex07-equality/java/PointTest.java).
 - **Exercise 8 — Comparable** (`compareTo`). Complete
   [Word.java](exercises/ex08-comparable/src/main/java/Word.java) so words are
   ordered by length, then run
-  [WordTest.java](exercises/ex08-comparable/src/test/java/WordTest.java).
+  [WordTest.java](exercises/ex08-comparable/java/WordTest.java).
 - **Exercise 9 — Instance counter** (static vs. instance fields). Complete the
   constructor and getters in
   [Robot.java](exercises/ex09-instance-counter/src/main/java/Robot.java) so all
   Robots share one count while each has its own id, then run
-  [RobotTest.java](exercises/ex09-instance-counter/src/test/java/RobotTest.java).
+  [RobotTest.java](exercises/ex09-instance-counter/java/RobotTest.java).

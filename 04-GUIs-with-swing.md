@@ -197,7 +197,7 @@ Try these self-contained, runnable exercises under the
   action listener to the button so that each click increments a counter and
   updates the label to `"Count: N"`. The test clicks the button for you with
   `button.doClick()` (so it needs no display) and checks the label — run
-  [CounterPanelTest.java](exercises/ex10-swing/src/test/java/CounterPanelTest.java).
+  [CounterPanelTest.java](exercises/ex10-swing/java/CounterPanelTest.java).
 - **Match the layout** (§4.1–4.2, no automated test). Open
   [RegistrationForm.java](exercises/ex10-swing/src/main/java/RegistrationForm.java)
   and press ▶ on `main`. Everything is currently crammed into a single row.

@@ -213,7 +213,7 @@ Practice the Dependency Inversion Principle with this exercise under the
   the high-level `Manager` depends directly on the concrete `Worker` class, so it
   ignores any `SuperWorker` you hand it. Make `Manager` depend on the `IWorker`
   abstraction instead, then run
-  [ManagerTest.java](exercises/ex15-dependency-inversion/src/test/java/ManagerTest.java).
+  [ManagerTest.java](exercises/ex15-dependency-inversion/java/ManagerTest.java).
 
   Note what the fix does *not* require: no second field, no second setter, and no
   `if` per worker type. One of the tests even hands `Manager` an implementation of

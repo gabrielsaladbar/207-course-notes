@@ -516,4 +516,4 @@ Implement a design pattern yourself in this exercise under the
   [TransitDirections.java](exercises/ex16-strategy/src/main/java/TransitDirections.java)
   (using [DrivingDirections.java](exercises/ex16-strategy/src/main/java/DrivingDirections.java)
   as a model). Then run
-  [NavigatorTest.java](exercises/ex16-strategy/src/test/java/NavigatorTest.java).
+  [NavigatorTest.java](exercises/ex16-strategy/test/java/NavigatorTest.java).

@@ -20,8 +20,10 @@ public class NestedPanelsExample {
     SwingUtilities.invokeLater(
         () -> {
           JPanel firstNamePanel = new JPanel();
-          firstNamePanel.add(new JLabel("First Name:"));
-          firstNamePanel.add(new JTextField(10));
+          JTextField firstNameField = new JTextField("First Name:");
+          firstNamePanel.add(firstNameField);
+          JTextField lastNameField = new JTextField("Last Name:");
+          firstNamePanel.add(lastNameField);
 
           JPanel lastNamePanel = new JPanel();
           lastNamePanel.add(new JLabel("Last Name:"));
